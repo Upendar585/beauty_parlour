@@ -1,0 +1,159 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blushberry Beauty Parlour</title>
+</head>
+
+<body style="
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FFF0F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+">
+
+    <div style="
+        width: 100%;
+        max-width: 100%;
+        background-color: #E8C5D0;
+        padding: 30px;
+        border-radius: 0px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        box-sizing: border-box;
+        text-align: center;
+    ">
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <img src="{% static 'images/Blushberry Beauty Parlour Logo.png' %}"
+                 alt="Blushberry Logo"
+                 style="width:800px;">
+
+            <h1 style="color:#800040;">
+                <i>Your Beauty, Embrace Your Glow!</i>
+            </h1>
+
+            <h2 style="color:#800040;">
+                Welcome to Blushberry, your happy place for beauty,
+                care and confidence. We believe every woman deserves
+                to feel beautiful, confident and special.
+            </h2>
+            <div>
+                <img src="https://www.habibonesalon.com/assets/salon-hero-C3dGU6lu.jpg" style="
+                width: 100%;
+                max-width: 450px;
+                height: 220px;
+                object-fit: cover;
+                border-radius: 15px;
+                ">
+                <img src="https://btsbeyondthesalon.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-9-2026-01_57_46-PM.png" style="
+                width: 100%;
+                max-width: 450px;
+                height: 220px;
+                object-fit: cover;
+                border-radius: 15px;
+                ">
+                <img src="https://img.magnific.com/free-photo/beautician-with-brush-applies-white-moisturizing-mask-face-young-girl-client-spa-beauty-salon_343596-4247.jpg?semt=ais_hybrid&w=740&q=80" style="
+                width: 100%;
+                max-width: 450px;
+                height: 220px;
+                object-fit: cover;
+                border-radius: 15px;
+                ">
+            </div>
+            <div style="
+                background-color: #FFF0F5;
+                width: 450px;
+                max-width: 100%;
+                margin: 25px auto;
+                padding: 30px;
+                border-radius: 30px;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+                box-sizing: border-box;
+                text-align: left;
+            ">
+
+                <h1 style="color:#800040; text-align:center;">
+                    <i>Register</i>
+                </h1>
+
+                <label style="color:#800040;">Name:</label>
+                <input type="text" name="Customer_Name"
+                       style="width:100%; padding:10px; box-sizing:border-box;"
+                       required>
+                <br><br>
+
+                <label style="color:#800040;">Mobile Number:</label>
+                <input type="tel" name="Mobile_Number"
+                       style="width:100%; padding:10px; box-sizing:border-box;"
+                       required>
+                <br><br>
+
+                <label style="color:#800040;">Email Address:</label>
+                <input type="email" name="Email_Address"
+                       style="width:100%; padding:10px; box-sizing:border-box;"
+                       required>
+                <br><br>
+
+                <label style="color:#800040;">Select Beauty Service:</label>
+
+                <select name="select_services"
+                        style="width:100%; padding:10px;"
+                        required>
+
+                    <option value="">-- Choose a Service --</option>
+                    <option value="Threading">Threading</option>
+                    <option value="Waxing">Waxing</option>
+                    <option value="Facials">Facials</option>
+                    <option value="Hair_Colouring">Hair Colouring</option>
+                    <option value="Manicure">Manicure</option>
+                    <option value="Pedicure">Pedicure</option>
+
+                </select>
+
+                <br><br>
+
+                <label style="color:#800040;">Booking Date:</label>
+                <input type="date" name="Booking_Date"
+                       style="width:100%; padding:10px; box-sizing:border-box;"
+                       required>
+                <br><br>
+
+                <label style="color:#800040;">Booking Time:</label>
+                <input type="time" name="Booking_Time"
+                       style="width:100%; padding:10px; box-sizing:border-box;"
+                       required>
+                <br><br>
+
+                <button type="submit"
+                        style="
+                            width:100%;
+                            padding:12px;
+                            background-color:#800040;
+                            color:white;
+                            border:none;
+                            border-radius:8px;
+                            font-size:17px;
+                            cursor:pointer;
+                        ">
+                    Book Appointment
+                </button>
+
+            </div>
+
+        </form>
+
+        <h5 style="color:#800040">address:hyderabad kphb road no:2</h5>
+
+    </div>
+
+</body>
+</html>
